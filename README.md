@@ -1,2 +1,3 @@
-# IUGC2025
+# MICCAI
 This repository contains the code for our paper submitted at MICCAI 2025 for Intrapartum Ultrasound Grand Challenge
+
